@@ -1,0 +1,14 @@
+.heading{
+ color: blueviolet;
+}
+.img{
+    width: 200px;
+}
+.box{
+    border: 1px solid grey;
+    width: 250px;
+    border-radius: 5px;
+        background-color: #dcbcbc;
+
+    text-align: center;
+}
